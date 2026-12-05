@@ -1,0 +1,49 @@
+backend/node_modules/
+backend/.env
+backend/uploads
+
+<<<<<<< HEAD
+# Build and Release Folders
+frontend/bin-debug/
+frontend/bin-release/
+frontend/[Oo]bj/
+frontend/[Bb]in/
+
+# Other files and folders
+frontend/.settings/
+
+# Executables
+frontend/*.swf
+frontend/*.air
+frontend/*.ipa
+frontend/*.apk
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+=======
+# Logs
+frontend/logs
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/*.local
+
+# Editor directories and files
+frontend/.vscode/*
+frontend/!.vscode/extensions.json
+frontend/.idea
+frontend/.DS_Store
+frontend/*.suo
+frontend/*.ntvs*
+frontend/*.njsproj
+frontend/*.sln
+frontend/*.sw?
+>>>>>>> d00cab6 (Premier commit)
