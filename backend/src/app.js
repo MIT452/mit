@@ -32,10 +32,11 @@ app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin"}}));
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://vercel.app"
+    "https://mit-iota-six.vercel.app"
   ],
   credentials: true
 }));
+
 
 app.use(express.json());
 app.use("/uploads", express.static(path.join(__dirname, "../uploads")));
